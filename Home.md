@@ -8,10 +8,10 @@ personal options for font, text size, spacing, contrast, motion, focus and colou
 
 ## Start here
 
-- [[Installation and setup]]: install the theme and decide how your users get it.
-- [[Accessibility options]]: what each person can change, and where.
-- [[FAQ]]: common questions and known limits.
-- [[Support and feedback]]: report a bug or suggest an improvement.
+- [[1. Installation and setup]]: install the theme and decide how your users get it.
+- [[2. Accessibility options]]: what each person can change, and where.
+- [[3. FAQ]]: common questions and known limits.
+- [[4. Support and feedback]]: report a bug or suggest an improvement.
 
 ## Full documentation
 
